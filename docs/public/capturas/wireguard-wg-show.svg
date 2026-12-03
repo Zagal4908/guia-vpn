@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="335" viewBox="0 0 530 335">
+<rect width="530" height="335" rx="10" fill="#1e1e2e"/>
+<path d="M10 0H520a10 10 0 0 1 10 10V34H0V10a10 10 0 0 1 10-10z" fill="#313244"/>
+<circle cx="20" cy="17" r="6" fill="#f38ba8"/><circle cx="39" cy="17" r="6" fill="#f9e2af"/><circle cx="58" cy="17" r="6" fill="#a6e3a1"/>
+<text x="80" y="22" font-family="Segoe UI,DejaVu Sans,Arial,sans-serif" font-size="13" fill="#cdd6f4">admin@madrid-vpn: ~</text>
+<g font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-size="14" fill="#cdd6f4">
+<text x="20" y="62" xml:space="preserve"><tspan fill="#a6e3a1">admin@madrid-vpn</tspan>:<tspan fill="#89b4fa">~</tspan>$ sudo wg show</text>
+<text x="20" y="83" xml:space="preserve"><tspan fill="#f9e2af">interface</tspan>: wg0</text>
+<text x="20" y="104" xml:space="preserve">  public key: 7bQ2lG0yHk4f3Nw9QhUo1mZ6sX8cR5aD2eT0vB+LpWk=</text>
+<text x="20" y="125" xml:space="preserve">  private key: (hidden)</text>
+<text x="20" y="146" xml:space="preserve">  listening port: 51820</text>
+<text x="20" y="167" xml:space="preserve"></text>
+<text x="20" y="188" xml:space="preserve"><tspan fill="#f9e2af">peer</tspan>: <tspan fill="#cba6f7">Xk9pR3sT7uV1wY5zA8bC2dE6fG0hJ4kL+mN3oP7qRsU=</tspan></text>
+<text x="20" y="209" xml:space="preserve">  endpoint: 198.51.100.20:51820</text>
+<text x="20" y="230" xml:space="preserve">  allowed ips: 10.10.0.2/32, 192.168.20.0/24</text>
+<text x="20" y="251" xml:space="preserve">  latest handshake: <tspan fill="#a6e3a1">12 seconds ago</tspan></text>
+<text x="20" y="272" xml:space="preserve">  transfer: 4.82 MiB received, 7.15 MiB sent</text>
+<text x="20" y="293" xml:space="preserve">  persistent keepalive: every 25 seconds</text>
+<text x="20" y="314" xml:space="preserve"><tspan fill="#a6e3a1">admin@madrid-vpn</tspan>:<tspan fill="#89b4fa">~</tspan>$ █</text>
+</g></svg>

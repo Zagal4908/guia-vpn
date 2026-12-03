@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="758" height="398" viewBox="0 0 758 398">
+<rect width="758" height="398" rx="10" fill="#1e1e2e"/>
+<path d="M10 0H748a10 10 0 0 1 10 10V34H0V10a10 10 0 0 1 10-10z" fill="#313244"/>
+<circle cx="20" cy="17" r="6" fill="#f38ba8"/><circle cx="39" cy="17" r="6" fill="#f9e2af"/><circle cx="58" cy="17" r="6" fill="#a6e3a1"/>
+<text x="80" y="22" font-family="Segoe UI,DejaVu Sans,Arial,sans-serif" font-size="13" fill="#cdd6f4">admin@madrid-pc01: ~</text>
+<g font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-size="14" fill="#cdd6f4">
+<text x="20" y="62" xml:space="preserve"><tspan fill="#a6e3a1">admin@madrid-pc01</tspan>:<tspan fill="#89b4fa">~</tspan>$ ping -c 4 192.168.20.7</text>
+<text x="20" y="83" xml:space="preserve">PING 192.168.20.7 (192.168.20.7) 56(84) bytes of data.</text>
+<text x="20" y="104" xml:space="preserve">64 bytes from 192.168.20.7: icmp_seq=1 ttl=62 time=<tspan fill="#f9e2af">14.8 ms</tspan></text>
+<text x="20" y="125" xml:space="preserve">64 bytes from 192.168.20.7: icmp_seq=2 ttl=62 time=<tspan fill="#f9e2af">14.2 ms</tspan></text>
+<text x="20" y="146" xml:space="preserve">64 bytes from 192.168.20.7: icmp_seq=3 ttl=62 time=<tspan fill="#f9e2af">14.5 ms</tspan></text>
+<text x="20" y="167" xml:space="preserve">64 bytes from 192.168.20.7: icmp_seq=4 ttl=62 time=<tspan fill="#f9e2af">14.3 ms</tspan></text>
+<text x="20" y="188" xml:space="preserve"></text>
+<text x="20" y="209" xml:space="preserve">--- 192.168.20.7 ping statistics ---</text>
+<text x="20" y="230" xml:space="preserve">4 packets transmitted, 4 received, <tspan fill="#a6e3a1">0% packet loss</tspan>, time 3005ms</text>
+<text x="20" y="251" xml:space="preserve">rtt min/avg/max/mdev = 14.212/14.450/14.801/0.226 ms</text>
+<text x="20" y="272" xml:space="preserve"></text>
+<text x="20" y="293" xml:space="preserve"><tspan fill="#a6e3a1">admin@madrid-pc01</tspan>:<tspan fill="#89b4fa">~</tspan>$ traceroute 192.168.20.7</text>
+<text x="20" y="314" xml:space="preserve">traceroute to 192.168.20.7 (192.168.20.7), 30 hops max, 60 byte packets</text>
+<text x="20" y="335" xml:space="preserve"> 1  192.168.10.1 (192.168.10.1)  0.412 ms  0.388 ms  0.371 ms   <tspan fill="#6c7086"># servidor VPN Madrid</tspan></text>
+<text x="20" y="356" xml:space="preserve"> 2  <tspan fill="#cba6f7">10.10.0.2 (10.10.0.2)</tspan>  14.102 ms  14.087 ms  14.064 ms <tspan fill="#6c7086"># túnel WireGuard</tspan></text>
+<text x="20" y="377" xml:space="preserve"> 3  192.168.20.7 (192.168.20.7)  14.533 ms  14.511 ms  14.498 ms</text>
+</g></svg>

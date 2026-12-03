@@ -1,0 +1,21 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'><defs>
+<style>text{font-family:"DejaVu Sans",Arial,sans-serif;fill:#1f2937}.t{font-size:22px;font-weight:bold}.s{font-size:15px}.x{font-size:13px;fill:#475569}.w{fill:#fff}</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker>
+<symbol id="pc" viewBox="0 0 60 50"><rect x="4" y="2" width="52" height="34" rx="4" fill="#334155"/><rect x="9" y="7" width="42" height="24" fill="#93c5fd"/><rect x="22" y="37" width="16" height="6" fill="#334155"/><rect x="12" y="43" width="36" height="5" rx="2" fill="#334155"/></symbol>
+<symbol id="srv" viewBox="0 0 60 70"><rect x="8" y="2" width="44" height="66" rx="5" fill="#0f766e"/><rect x="14" y="10" width="32" height="6" rx="2" fill="#99f6e4"/><rect x="14" y="22" width="32" height="6" rx="2" fill="#99f6e4"/><circle cx="18" cy="56" r="3" fill="#a7f3d0"/><circle cx="28" cy="56" r="3" fill="#fde68a"/></symbol>
+<symbol id="cloud" viewBox="0 -30 200 140"><path d="M50 95 a35 35 0 0 1 0-70 a45 45 0 0 1 85-10 a38 38 0 0 1 35 80 z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/></symbol>
+<marker id="b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#0f766e"/></marker></defs><rect width='100%' height='100%' fill='#fff'/><text x="260" y="36" text-anchor="middle" class="t">Paquete dentro del túnel</text>
+<rect x="40" y="70" width="440" height="110" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+<text x="60" y="96" class="s" font-weight="bold">1. Paquete original (LAN)</text>
+<rect x="60" y="110" width="170" height="50" rx="6" fill="#bfdbfe"/><text x="145" y="140" text-anchor="middle" class="x" style="fill:#1e3a8a">IP 10.50 → 20.7</text>
+<rect x="235" y="110" width="225" height="50" rx="6" fill="#dbeafe"/><text x="347" y="140" text-anchor="middle" class="x" style="fill:#1e3a8a">Datos (ICMP / TCP)</text>
+<line x1="260" y1="185" x2="260" y2="225" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+<text x="275" y="210" class="x">cifrado ChaCha20</text>
+<rect x="40" y="235" width="440" height="160" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+<text x="60" y="262" class="s" font-weight="bold">2. Paquete encapsulado (Internet)</text>
+<rect x="60" y="280" width="140" height="90" rx="6" fill="#0f766e"/><text x="130" y="318" text-anchor="middle" class="x" style="fill:#fff">IP 203.0.113.10</text><text x="130" y="338" text-anchor="middle" class="x" style="fill:#fff">→ 198.51.100.20</text>
+<rect x="205" y="280" width="70" height="90" rx="6" fill="#14b8a6"/><text x="240" y="330" text-anchor="middle" class="x" style="fill:#fff">UDP</text>
+<rect x="280" y="280" width="180" height="90" rx="6" fill="#334155"/><text x="370" y="320" text-anchor="middle" class="x" style="fill:#e2e8f0">🔒 ███████████</text><text x="370" y="342" text-anchor="middle" class="x" style="fill:#e2e8f0">carga cifrada</text>
+<line x1="260" y1="400" x2="260" y2="440" stroke="#0f766e" stroke-width="3" marker-end="url(#a)"/>
+<rect x="40" y="450" width="440" height="50" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+<text x="260" y="481" text-anchor="middle" class="s">3. Sevilla descifra y entrega a 192.168.20.7</text></svg>

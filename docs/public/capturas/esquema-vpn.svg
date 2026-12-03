@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='380' viewBox='0 0 900 380'><defs>
+<style>text{font-family:"DejaVu Sans",Arial,sans-serif;fill:#1f2937}.t{font-size:22px;font-weight:bold}.s{font-size:15px}.x{font-size:13px;fill:#475569}.w{fill:#fff}</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0f766e"/></marker>
+<symbol id="pc" viewBox="0 0 60 50"><rect x="4" y="2" width="52" height="34" rx="4" fill="#334155"/><rect x="9" y="7" width="42" height="24" fill="#93c5fd"/><rect x="22" y="37" width="16" height="6" fill="#334155"/><rect x="12" y="43" width="36" height="5" rx="2" fill="#334155"/></symbol>
+<symbol id="srv" viewBox="0 0 60 70"><rect x="8" y="2" width="44" height="66" rx="5" fill="#0f766e"/><rect x="14" y="10" width="32" height="6" rx="2" fill="#99f6e4"/><rect x="14" y="22" width="32" height="6" rx="2" fill="#99f6e4"/><circle cx="18" cy="56" r="3" fill="#a7f3d0"/><circle cx="28" cy="56" r="3" fill="#fde68a"/></symbol>
+<symbol id="cloud" viewBox="0 -30 200 140"><path d="M50 95 a35 35 0 0 1 0-70 a45 45 0 0 1 85-10 a38 38 0 0 1 35 80 z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/></symbol>
+<marker id="b" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#0f766e"/></marker></defs><rect width='100%' height='100%' fill='#fff'/><text x="450" y="38" text-anchor="middle" class="t">Esquema de una VPN</text>
+<rect x="20" y="70" width="230" height="260" rx="14" fill="#f0fdfa" stroke="#14b8a6" stroke-width="2"/>
+<text x="135" y="98" text-anchor="middle" class="s" font-weight="bold">Red A</text>
+<use href="#pc" x="45" y="120" width="60" height="50"/><use href="#pc" x="45" y="215" width="60" height="50"/>
+<use href="#srv" x="160" y="150" width="60" height="80"/><text x="190" y="250" text-anchor="middle" class="x">Gateway VPN</text>
+<line x1="105" y1="145" x2="165" y2="180" stroke="#64748b" stroke-width="2"/><line x1="105" y1="240" x2="165" y2="200" stroke="#64748b" stroke-width="2"/>
+<rect x="650" y="70" width="230" height="260" rx="14" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+<text x="765" y="98" text-anchor="middle" class="s" font-weight="bold">Red B</text>
+<use href="#srv" x="680" y="150" width="60" height="80"/><text x="710" y="250" text-anchor="middle" class="x">Gateway VPN</text>
+<use href="#pc" x="795" y="120" width="60" height="50"/><use href="#pc" x="795" y="215" width="60" height="50"/>
+<line x1="735" y1="180" x2="795" y2="145" stroke="#64748b" stroke-width="2"/><line x1="735" y1="200" x2="795" y2="240" stroke="#64748b" stroke-width="2"/>
+<use href="#cloud" x="330" y="100" width="240" height="140"/><text x="450" y="185" text-anchor="middle" class="s" font-weight="bold">Internet</text>
+<rect x="240" y="275" width="420" height="34" rx="17" fill="#0f766e"/>
+<text x="450" y="297" text-anchor="middle" class="s w" style="fill:#fff">🔒 Túnel cifrado (encapsulación)</text>
+<path d="M222 190 C260 270, 300 290, 300 292" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 4"/>
+<path d="M678 190 C640 270, 600 290, 600 292" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="450" y="355" text-anchor="middle" class="x">Los routers de Internet solo ven paquetes cifrados entre las IP públicas de los gateways</text></svg>
